@@ -1,0 +1,189 @@
+# Framewala Studio (DEMO) — Wedding Photographer, Satellite Ahmedabad
+> DEMO fictional studio website built by MJ AI Systems as a sample. Not a real business.
+- Services: candid + traditional wedding photography, cinematic wedding film, drone, pre-wedding shoots, albums.
+- Prices: Essential ₹35,000/day (traditional photo+video); Signature ₹55,000/day (+candid); Royal ₹95,000/day (cinematic film+drone+album); 2-day from ₹85,000; 3-day ₹1,25,000–₹1,60,000; pre-wedding ₹18,000 (half-day) / ₹35,000 (full-day with teaser); drone add-on ₹8,000–₹20,000.
+- Area: Satellite, Ahmedabad; travels to Gandhinagar, Vadodara, Surat, Udaipur, Jaipur, Goa (travel quoted upfront).
+- Contact: WhatsApp/call +91-99999-99999 (demo number), Mon–Sat 10:00–19:30 IST. Date check via WhatsApp with date+venue+functions.
+- Delivery: teaser photos 48–72 hours; edited photos 3–4 weeks; highlight film 4–6 weeks.
+- Peak season Nov–Feb: book 4–8 months ahead.
+## Pages
+- Home: https://mjaisystems.github.io/photographer-demo/
+- Packages: https://mjaisystems.github.io/photographer-demo/services.html
+- Wedding: https://mjaisystems.github.io/photographer-demo/wedding-photography.html
+- Pre-Wedding: https://mjaisystems.github.io/photographer-demo/pre-wedding.html
+- Candid & Film: https://mjaisystems.github.io/photographer-demo/candid-film.html
+- Portfolio: https://mjaisystems.github.io/photographer-demo/portfolio.html
+- About: https://mjaisystems.github.io/photographer-demo/about.html
+- Contact: https://mjaisystems.github.io/photographer-demo/contact.html
+
+## Full price list
+- Essential — 1 din, traditional photo + video: ₹35,000 / day — 1 traditional photographer + 1 videographer, edited video + highlight, saari digital photos
+- Signature — 1 din, candid + traditional: ₹55,000 / day — Traditional team + 1 candid photographer, edited photos, highlight film
+- Royal — 1 din, cinematic film + drone + album: ₹95,000 / day — Candid + traditional + cinematographer, drone, handcrafted album, priority delivery
+- 2-din package (engagement/reception + wedding): ₹85,000 se — Dono din photo + video, candid included
+- 3-din package (haldi/mehendi/sangeet + wedding): ₹1,25,000–₹1,60,000 — Multi-function coverage, cinematic edit options ke saath
+- Pre-wedding shoot (half-day / full-day): ₹18,000 / ₹35,000 — Edited photos; full-day mein teaser film included
+- Drone add-on: ₹8,000–₹20,000 — Flight time aur permissions par depend
+- Extra album / parent album: ₹12,000 se — Size aur pages ke hisaab se
+
+## FAQs
+Q: Ahmedabad mein wedding photography ka package kitne se start hota hai?
+A: Framewala Studio (DEMO) ke packages ₹35,000 per day se start hote hain — traditional photo + video included. Candid ke saath Signature package ₹55,000/day hai, aur cinematic film + drone + album wala Royal package ₹95,000/day. 2–3 din ki shaadi (haldi, mehendi, sangeet, wedding) ke combined packages ₹85,000–₹1,60,000 tak jaate hain. Final quote date, venue aur functions par depend karta hai — WhatsApp par date bhejo, exact quote milega.
+
+Q: Meri date available hai ya nahi, kaise pata chalega?
+A: WhatsApp par apni shaadi ki date aur venue bhejo — hum turant check karke batayenge. November–February peak season mein achhi dates 4–8 mahine pehle book ho jaati hain, isliye date fix hote hi check kar lena best hai. Date hold karne ke liye booking advance lagta hai, jo package mein adjust ho jata hai.
+
+Q: Candid aur traditional photography mein kya farak hai?
+A: Traditional photographer posed family photos aur har ritual ki formal coverage leta hai — koi rishtedaar miss nahi hota. Candid photographer bina pose karwaye real moments pakadta hai — hasi, aansu, chhoti-chhoti reactions. Dono ka combination best rehta hai, isliye hamare Signature aur Royal packages mein dono included hain.
+
+Q: Photos aur film kitne din mein milte hain?
+A: Teaser photos 48–72 ghante mein WhatsApp par mil jaate hain taaki aap turant share kar sako. Edited photos ka full set aam taur par 3–4 hafte, highlight film 4–6 hafte aur album uske baad ready hota hai. Royal package mein priority delivery included hai.
+
+Q: Kya aap Ahmedabad ke bahar destination wedding cover karte hain?
+A: Haan — Gandhinagar, Vadodara, Surat, Udaipur, Jaipur aur Goa tak team travel karti hai. Outstation travel aur stay actuals par alag se quote hota hai, pehle se clearly bata diya jata hai — koi hidden charge nahi.
+
+Q: Pre-wedding shoot kitne ka hota hai?
+A: Pre-wedding shoot ₹18,000 se start hota hai (half-day, 1 location, edited photos). Full-day 2-location shoot with teaser film ₹35,000 tak jata hai. Wedding package ke saath book karne par pre-wedding par special price milta hai.
+
+## Wedding Photography Packages in Ahmedabad — ₹35,000/day se
+Framewala Studio (DEMO), Satellite Ahmedabad ke wedding photography packages ₹35,000 per day se start hote hain. Signature candid package ₹55,000/day aur cinematic film + drone + album wala Royal package ₹95,000/day hai. 2–3 din ke combined packages ₹85,000–₹1,60,000. Har package mein edited photos aur highlight film included hai; outstation travel pehle se clear quote hota hai.
+Q: Package mein kya-kya included hai?
+A: Essential mein traditional photo + video, edited video aur saari digital photos. Signature mein candid photographer jud jata hai. Royal mein cinematographer, drone, handcrafted album aur priority delivery included hai.
+
+Q: Kya package customize ho sakta hai?
+A: Haan — functions, hours aur team size ke hisaab se quote banta hai. Haldi/mehendi jaise chhote functions add karne par combined price milta hai.
+
+Q: Booking advance kitna hai?
+A: Date hold karne ke liye advance lagta hai jo total package mein adjust ho jata hai. Exact amount WhatsApp par date confirm karte time bataya jata hai.
+
+Q: Drone ke liye permission chahiye?
+A: Venue aur area ke hisaab se drone rules lagte hain. Jahan allowed hai wahan hum aerial coverage karte hain; nahi ho paye to pehle bata dete hain.
+
+Q: Album kitne pages ka hota hai?
+A: Royal package ka handcrafted album standard size mein aata hai; bada size ya parent albums add-on mein milte hain (₹12,000 se).
+
+Q: Payment kab karna hota hai?
+A: Advance booking par, baaki shaadi ke aas-paas installments mein — schedule quote ke saath likh kar diya jata hai.
+
+## Wedding Photography in Ahmedabad — Candid + Traditional ₹35,000/day se
+Ahmedabad mein wedding photography Framewala Studio (DEMO) ke paas ₹35,000 per day se start hoti hai — traditional photo + video ke saath. Candid photographer ke saath Signature package ₹55,000/day hai. Team haldi, mehendi, sangeet, wedding aur reception — Gujarati rituals ki poori samajh ke saath cover karti hai, teaser photos 48–72 ghante mein milte hain.
+Q: Ek din mein kitne ghante coverage milti hai?
+A: Standard package mein ek full function day (lagbhag 10 ghante tak) cover hota hai. Zyada hours ya dusra function add karne par quote adjust hota hai.
+
+Q: Team mein kitne log aate hain?
+A: Essential mein 2 (photo + video), Signature mein 3 (candid extra), Royal mein 4+ (cinematographer aur drone operator ke saath).
+
+Q: Kya aap Gujarati rituals samajhte hain?
+A: Haan — kankotri lekhan, haldi, mehendi, garba/sangeet, hastmelap, vidaai — har ritual ka sahi pal team ko pata hota hai.
+
+Q: Photos kitni milti hain?
+A: Saari achhi photos edited karke digital milti hain — aam taur par ek din mein sainkadon edited photos. Koi per-photo charge nahi.
+
+Q: Venue par kab pahunchte ho?
+A: Team function se pehle pahunch kar venue aur light check karti hai, taaki entry se pehle sab ready ho.
+
+Q: Backup camera aur data safety?
+A: Har shooter ke paas backup body aur cards hote hain, aur data usi raat do jagah backup hota hai — aapke pal safe hain.
+
+## Pre-Wedding Shoot in Ahmedabad — ₹18,000 se
+Ahmedabad mein pre-wedding shoot Framewala Studio (DEMO) ke paas ₹18,000 se start hota hai — half-day, ek location, edited photos ke saath. Full-day do-location shoot teaser film ke saath ₹35,000 hai. Riverfront, heritage pols, Sarkhej Roza ke aas-paas ya aapki pasand ki location — theme aur outfit planning mein team guide karti hai.
+Q: Pre-wedding ke liye best location kaunsi hai?
+A: Riverfront aur heritage areas Ahmedabad mein sabse zyada pasand kiye jate hain. Location permission jahan chahiye, hum pehle bata dete hain.
+
+Q: Kitne outfit changes milte hain?
+A: Half-day mein 2, full-day mein 3–4 outfit changes aaram se ho jate hain. Outfit aapke apne hote hain; styling tips hum dete hain.
+
+Q: Photos kab milti hain?
+A: Edited photos aam taur par 1–2 hafte mein mil jati hain, taaki shaadi se pehle save-the-date aur invitations mein use ho sakein.
+
+Q: Teaser film kya hoti hai?
+A: 60–90 second ki chhoti cinematic film jo sangeet par ya Instagram par share karne ke kaam aati hai. Full-day package mein included hai.
+
+Q: Makeup artist included hai?
+A: Makeup add-on ke roop mein arrange ho sakta hai, ya aap apna artist la sakte hain — dono chalega.
+
+Q: Wedding package ke saath discount hai?
+A: Haan, wedding package ke saath pre-wedding book karne par special combined price milta hai. WhatsApp par poochho.
+
+## Candid Photography & Cinematic Wedding Film in Ahmedabad — ₹55,000/day se
+Candid wedding photography aur cinematic film Framewala Studio (DEMO), Ahmedabad mein ₹55,000 per day (Signature, candid + traditional) se start hoti hai. Royal package ₹95,000/day mein dedicated cinematographer, drone aerial shots, handcrafted album aur priority delivery included hai. Highlight film 4–6 hafte mein milti hai, teaser 48–72 ghante mein.
+Q: Candid photographer alag kyun chahiye?
+A: Traditional photographer posed shots mein busy rehta hai. Candid shooter sirf real moments par focus karta hai — isiliye dono ka combination best album deta hai.
+
+Q: Cinematic film aur normal video mein farak?
+A: Normal video poora function seedha record karta hai. Cinematic film movie-style edit hoti hai — trailer, highlight, music aur kahani ke saath.
+
+Q: Drone shots har venue par milte hain?
+A: Jahan venue aur local rules allow karte hain wahan haan. Permission na mile to pehle bata kar alternative shots plan karte hain.
+
+Q: Same-day teaser mil sakta hai?
+A: Royal package mein priority delivery hai; reception par dikhane ke liye same-day edit add-on ke roop mein quote hota hai.
+
+Q: Film kitni lambi hoti hai?
+A: Highlight film aam taur par 4–7 minute, trailer 60–90 second, aur full edited video functions ke hisaab se lamba hota hai.
+
+Q: Music copyright ka kya?
+A: Film ke liye licensed/background music use hota hai taaki Instagram/YouTube par share karne mein dikkat na aaye.
+
+## Wedding Portfolio — Framewala Studio Ahmedabad (DEMO)
+Framewala Studio (DEMO) ka portfolio: wedding, pre-wedding, candid aur cinematic film stills — Ahmedabad aur destination shaadiyon se. Neeche category tap karke kaam dekho. Yeh DEMO page hai, isliye photos stock hain; asli studio ki apni shaadiyon ki gallery yahan lagegi, venue aur date ke saath.
+Q: Kya poori shaadi ki gallery dekh sakte hain?
+A: Haan — WhatsApp par maango, hum ek poori shaadi ki sample gallery bhej denge taaki sirf best photos nahi, poora kaam dikhe.
+
+Q: Photos kis style mein edit hoti hain?
+A: Natural skin tones ke saath warm colour grade — na zyada filter, na dull. Raw vs edited ka farak home page par slider mein dekho.
+
+Q: Kya aap humari photos Instagram par daloge?
+A: Sirf aapki permission se. Privacy chahiye to booking par hi bata do, photos kahin share nahi hongi.
+
+Q: Destination wedding ka portfolio hai?
+A: Team Gandhinagar, Vadodara, Udaipur aur Goa tak shoot kar chuki hai (DEMO). Apne venue ki date ke liye WhatsApp karo.
+
+Q: Album ke samples dekh sakte hain?
+A: Haan, studio par album samples rakhe hain — appointment lekar aa jao, chai humari taraf se.
+
+Q: Video samples kahan milenge?
+A: Highlight film aur teaser ke samples WhatsApp par bhej diye jate hain — date ke saath message karo.
+
+## About Framewala Studio — Wedding Photographer in Satellite, Ahmedabad (DEMO)
+Framewala Studio (DEMO) Satellite, Ahmedabad based wedding photography aur film studio hai — 300+ shaadiyaan, candid + traditional team, aur 4.9★ demo rating ke saath. Studio Gujarati, Hindi aur English teeno mein baat karta hai aur Ahmedabad ke alawa Gandhinagar, Vadodara, Udaipur aur Goa mein destination weddings cover karta hai.
+Q: Studio kahan hai?
+A: Satellite, Ahmedabad mein (DEMO address). Milne ke liye WhatsApp par appointment le lo — shaadi ke season mein team aksar shoots par hoti hai.
+
+Q: Team mein kaun-kaun hai?
+A: Lead photographer, candid shooter, traditional photographer, videographer/cinematographer aur editor — package ke hisaab se team size badhta hai.
+
+Q: Kitne saal ka experience hai?
+A: DEMO studio ke roop mein 300+ shaadiyon ka dawa dikhaya gaya hai — asli studio apna real experience aur reviews yahan likhega.
+
+Q: Kya aap sirf shaadi hi karte hain?
+A: Wedding aur pre-wedding main kaam hai; engagement, baby shower aur corporate events bhi enquiry par cover hote hain.
+
+Q: Booking kaise confirm hoti hai?
+A: Date check → quote → advance → booking confirm. Sab kuch WhatsApp par likhit mein milta hai.
+
+Q: Kya hum shoot se pehle mil sakte hain?
+A: Bilkul — milna ya video call, dono ho sakta hai. Couple ko photographer ke saath comfortable hona sabse zaroori hai.
+
+## Contact — Apni Shaadi Ki Date Check Karo | Framewala Studio Ahmedabad (DEMO)
+Framewala Studio (DEMO), Satellite Ahmedabad se sampark karo: WhatsApp ya call +91-99999-99999 (demo number), Mon–Sat 10am–7:30pm. Sabse tez tareeka: WhatsApp par shaadi ki date, venue aur functions bhejo — date availability aur exact quote wahi mil jayega. November–February ki dates jaldi bhar jaati hain.
+Q: Date check karne ke liye kya bhejun?
+A: Shaadi ki date, venue/city, aur kaun-kaun se functions hain (haldi, mehendi, sangeet, wedding, reception) — bas itna WhatsApp kar do.
+
+Q: Quote kitni der mein milta hai?
+A: Aam taur par usi din. Peak season mein thoda samay lag sakta hai, lekin date availability pehle bata di jati hai.
+
+Q: Studio aa kar mil sakte hain?
+A: Haan, appointment se. Satellite, Ahmedabad (DEMO) — album samples aur film samples wahi dikha denge.
+
+Q: Kya aap dusre sheher aate hain?
+A: Haan — Gandhinagar, Vadodara, Surat, Udaipur, Jaipur, Goa. Travel aur stay quote mein pehle se clear hota hai.
+
+Q: Advance kitna dena hota hai?
+A: Date hold karne ke liye advance lagta hai jo package mein adjust ho jata hai. Amount quote ke saath likha milta hai.
+
+Q: Date change ho jaye to?
+A: Pehle se batao to nayi date par availability ke hisaab se booking shift karne ki poori koshish hoti hai — terms booking par clear kiye jate hain.
+
+## Website offer (MJ AI Systems)
+Simple enquiry-only website like this demo: ₹7,499 one-time, first-year retainer included, renewal ₹6,000/year. Domain bought by client in own name (domain cost excluded). What-you-see-is-what-you-get; no booking/payment/database — advanced features custom-quoted. One ₹55,000 wedding booking is ~7x the website price; one ₹1.5 lakh multi-day booking ~20x (illustrative).

@@ -1,0 +1,17 @@
+# Framewala Studio (DEMO) — Wedding Photographer, Satellite Ahmedabad
+> DEMO fictional studio website built by MJ AI Systems as a sample. Not a real business.
+- Services: candid + traditional wedding photography, cinematic wedding film, drone, pre-wedding shoots, albums.
+- Prices: Essential ₹35,000/day (traditional photo+video); Signature ₹55,000/day (+candid); Royal ₹95,000/day (cinematic film+drone+album); 2-day from ₹85,000; 3-day ₹1,25,000–₹1,60,000; pre-wedding ₹18,000 (half-day) / ₹35,000 (full-day with teaser); drone add-on ₹8,000–₹20,000.
+- Area: Satellite, Ahmedabad; travels to Gandhinagar, Vadodara, Surat, Udaipur, Jaipur, Goa (travel quoted upfront).
+- Contact: WhatsApp/call +91-99999-99999 (demo number), Mon–Sat 10:00–19:30 IST. Date check via WhatsApp with date+venue+functions.
+- Delivery: teaser photos 48–72 hours; edited photos 3–4 weeks; highlight film 4–6 weeks.
+- Peak season Nov–Feb: book 4–8 months ahead.
+## Pages
+- Home: https://mjaisystems.github.io/photographer-demo/
+- Packages: https://mjaisystems.github.io/photographer-demo/services.html
+- Wedding: https://mjaisystems.github.io/photographer-demo/wedding-photography.html
+- Pre-Wedding: https://mjaisystems.github.io/photographer-demo/pre-wedding.html
+- Candid & Film: https://mjaisystems.github.io/photographer-demo/candid-film.html
+- Portfolio: https://mjaisystems.github.io/photographer-demo/portfolio.html
+- About: https://mjaisystems.github.io/photographer-demo/about.html
+- Contact: https://mjaisystems.github.io/photographer-demo/contact.html
